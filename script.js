@@ -131,8 +131,7 @@ document.getElementById('loginForm').addEventListener('submit', function (e) {
             <h3 class="place-name">${place.name}</h3>
             <p class="place-description">${place.desc}</p>
             <a href="${place.map}" target="_blank" rel="noopener noreferrer" class="map-link"> Visit</a>
-          </div>
-        `;
+          </div>`;
         container.appendChild(div);
       }
       currentIndex += count;
