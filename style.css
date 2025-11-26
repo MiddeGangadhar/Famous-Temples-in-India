@@ -1,0 +1,281 @@
+body {
+box-sizing: border-box;
+}
+   
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+
+}
+
+html, body {
+height: 100%;
+}
+
+/* Login Screen */
+.login-container {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+url('https://wallpapers.com/images/hd/akal-takht-and-golden-temple-hd-rtj9gimjf6m52so5.jpg') center/cover;
+display: flex;
+justify-content: center;
+align-items: center;
+z-index: 1000;
+}
+
+.login-card {
+background:linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)); 
+backdrop-filter: blur(20px);
+padding: 3rem;
+border-radius: 20px;
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+width: 100%;
+max-width: 400px;
+text-align: center;
+border: 1px solid rgba(255, 255, 255, 0.274);
+}
+
+.login-title {
+font-size: 2rem;
+font-weight: 700;
+margin-bottom: 0.5rem;
+background: linear-gradient(135deg, #f3dc0a, #fb0303,#f3dc0a);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.login-subtitle {
+color: #07ed25;
+margin-bottom: 2rem;
+font-size: 1rem;
+}
+.form-group {
+margin-bottom: 1.5rem;
+text-align: left;
+}
+.form-input {
+width: 100%;
+padding: 1rem;
+border: 2px solid #e1e5e977;
+border-radius: 12px;
+font-size: 1rem;
+transition: all 0.3s ease;
+background: #f8f9fa43;
+}
+.form-input:focus {
+outline: none;
+border-color: #deee06;
+background: rgba(255, 255, 255, 0.574);
+box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+.login-btn {
+width: 100%;
+padding: 1rem;
+background: linear-gradient(135deg, #ba2479, #2d2c2cf3);
+color: white;
+border: none;
+border-radius: 12px;
+font-size: 1.1rem;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 25px rgba(215, 53, 255, 0.341);
+}
+
+/* Main Content */
+.main-content {
+display: none;
+min-height: 100%;
+background: #f20392;
+background-image: url('https://wallpapers.com/images/featured/plain-background-0aqx3e65vih1xev1.jpg');
+background-size:cover;
+background-position: center;
+}
+/* Header */
+.header {
+background: linear-gradient(135deg, #8c4502f5, hwb(37 3% 5%),#dec60af4);
+color: white;
+padding: 2rem 1rem;
+text-align: center;
+position: relative;
+}
+
+.site-title {
+font-size: 2.5rem;
+font-weight: 800;
+margin-bottom: 0.5rem;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+color: #121212;
+}
+.site-subtitle {
+font-size: 1.4rem;
+opacity: 0.9;
+font-weight: 500;
+font-style: oblique;
+color: #080808;
+}
+.exit-btn {
+position: absolute;
+top: 4rem;
+right: 6rem;
+background: rgba(228, 52, 3, 0.742);
+color: white;
+border: none;
+margin-right: 0.05px;
+margin-bottom: 20px;
+padding: 0.99rem 1.5rem;
+border-radius: 25px;
+cursor: pointer;
+font-weight: 600;
+width: 140px;
+transition: all 0.3s ease;
+backdrop-filter: blur(10px);
+}
+hr{
+margin-top: 1rem;
+border: none;
+height: 1px;
+background: linear-gradient(to right, transparent, #ccc, transparent);
+color: white;
+}
+.exit-btn:hover {
+background: rgba(8, 8, 8, 0.936);
+transform: translateY(-2px);
+}
+/* Gallery */
+.gallery-container {
+padding: 3rem 2rem;
+max-width: 1400px;
+margin: 0 auto;
+}
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+gap: 2rem;
+margin-bottom: 3rem;
+
+}
+.place-card {
+background: rgb(221, 217, 217);
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0px 5px 5px rgba(6, 6, 6, 0.967);
+transition: all 0.4s ease;
+border: 1px solid rgba(165, 161, 161, 0.05);
+}
+.place-card:hover {
+transform: translateY(-10px);
+box-shadow: 0px 0px 10px  rgb(220, 224, 6);
+}
+.place-image {
+width: 100%;
+height: 250px;
+object-fit: cover;
+transition: transform 0.4s ease;
+}
+.place-card:hover .place-image {
+transform: scale(1.05);
+}
+.place-content {
+padding: 1.5rem;
+}
+.place-name {
+font-size: 1.4rem;
+font-weight: 700;
+margin-bottom: 0.75rem;
+color: #2d3748;
+}
+.place-description {
+color: #666;
+line-height: 1.6;
+margin-bottom: 1.5rem;
+font-size: 0.95rem;
+text-align: justify;
+}
+.map-link {
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+background: linear-gradient(135deg, #ff6b35, #f7931e);
+color: white;
+text-decoration: none;
+padding: 0.75rem 1.5rem;
+border-radius: 25px;
+font-weight: 600;
+transition: all 0.3s ease;
+font-size: 0.9rem;
+margin-top: 0px 0px 0px 0px;
+}
+.map-link:hover {
+transform: translateY(-2px);
+box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+}
+/* See More Button */
+.see-more-container {
+text-align: center;
+padding-bottom: 3rem;
+}
+.see-more-btn {
+background: linear-gradient(135deg, #f73905, #ff8a04);
+color: white;
+border: none;
+padding: 1rem 2.5rem;
+border-radius: 50px;
+font-size: 1.1rem;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.3s ease;
+box-shadow: 0 8px 25px rgba(255, 107, 53, 0.3);
+}
+.see-more-btn:hover {
+transform: translateY(-3px);
+box-shadow: 0 12px 35px rgba(255, 107, 53, 0.4);
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+.login-card {
+margin: 1rem;
+padding: 2rem;
+}
+.site-title {
+font-size: 2rem;
+}
+.exit-btn {
+position: static;
+margin-top: 1rem;
+}
+.gallery {
+grid-template-columns: 1fr;
+gap: 1.5rem;
+}
+.gallery-container {
+padding: 2rem 1rem;
+}
+}
+/* Loading Animation */
+.loading {
+display: inline-block;
+width: 20px;
+height: 20px;
+border: 3px solid rgba(255, 255, 255, 0.3);
+border-radius: 50%;
+border-top-color: white;
+animation: spin 1s ease-in-out infinite;
+}
+@keyframes spin {
+to { transform: rotate(360deg); }
+}
